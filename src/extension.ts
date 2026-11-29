@@ -8,6 +8,10 @@ let statusBarItem: vscode.StatusBarItem;
 let pollIntervalTimer: NodeJS.Timeout | undefined;
 
 export function activate(context: vscode.ExtensionContext) {
+    // Version 1.1 gave each window its own CLAUDE_CONFIG_DIR in its terminals. This version doesn't
+    // use it (that moved to Claude Away Connector), so clear what 1.1 left behind.
+    context.environmentVariableCollection.clear();
+
     // Create the status bar item
     statusBarItem = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Left, 100);
     statusBarItem.command = 'claudeSwap.switchAccount';

@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="icon.svg" width="112" height="112" alt="Claude Swap Status logo">
+<img src="icon.png" width="112" height="112" alt="Claude Swap Status logo">
 
 # Claude Swap Status
+
+> **Per-window accounts, usage per account and the Claude Away handoff moved to [Claude Away Connector](https://marketplace.visualstudio.com/items?itemName=smith89k.claude-away-connector)** ([Open VSX](https://open-vsx.org/extension/smith89k/claude-away-connector)).
+> Version 1.2 is the cswap-based Claude Swap Status again (the same as 0.2). It leaves `~/.claude-accounts` untouched, so the Connector finds your accounts there.
 
 **See your Claude Code usage in the status bar of Antigravity IDE or VS Code, and swap account with one click.**
 

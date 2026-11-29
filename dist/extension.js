@@ -41,6 +41,7 @@ var execAsync = (0, import_util.promisify)(import_child_process.exec);
 var statusBarItem;
 var pollIntervalTimer;
 function activate(context) {
+  context.environmentVariableCollection.clear();
   statusBarItem = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Left, 100);
   statusBarItem.command = "claudeSwap.switchAccount";
   context.subscriptions.push(statusBarItem);

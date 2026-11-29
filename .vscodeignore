@@ -11,3 +11,9 @@ convert.js
 icon.svg
 tsconfig.json
 .github/**
+out-test/**
+art/**
+docs/**
+test-launch/**
+media/**
+*.vsix
